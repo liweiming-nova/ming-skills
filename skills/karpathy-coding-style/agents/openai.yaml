@@ -1,0 +1,4 @@
+version: 1
+display_name: Karpathy Coding Style
+short_description: Pragmatic coding rules for simple, surgical, goal-driven implementation.
+default_prompt: Use this skill to keep the implementation simple, explicit about assumptions, and tightly scoped to the requested change.

@@ -1,0 +1,4 @@
+version: 1
+display_name: Your Skill
+short_description: Short summary of what this skill helps with.
+default_prompt: Help me use this skill effectively.

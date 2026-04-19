@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Editor
+.idea/
+.vscode/
+
+# Local temp files
+*.log
+*.tmp
