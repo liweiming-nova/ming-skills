@@ -1,0 +1,37 @@
+[[skills]]
+name = "karpathy-coding-style"
+description = "Pragmatic coding style rules for simple, surgical, goal-driven implementation."
+enabled = true
+install_command = []
+update_command = [
+  "python",
+  "scripts/skill_updaters/import_from_codex.py",
+  "--skill",
+  "karpathy-coding-style",
+]
+
+[[skills]]
+name = "ui-ux-pro-max"
+description = "Premium UI/UX skill for high-quality page, component, and design-system work."
+enabled = true
+install_command = [
+  "npx",
+  "--yes",
+  "uipro-cli",
+  "init",
+  "--ai",
+  "codex",
+]
+update_command = [
+  "python",
+  "scripts/skill_updaters/import_from_codex.py",
+  "--skill",
+  "ui-ux-pro-max",
+]
+
+[[skills]]
+name = "git-commit-spec"
+description = "Conventional Commits style guidance for safe, well-scoped git commits."
+enabled = false
+install_command = []
+update_command = []

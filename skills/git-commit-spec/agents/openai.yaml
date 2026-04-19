@@ -1,0 +1,4 @@
+version: 1
+display_name: Git Commit Spec
+short_description: Create conventional, safe, well-scoped git commits.
+default_prompt: Use this skill to inspect changes, stage one logical unit of work, and write a Conventional Commits style git commit message.
